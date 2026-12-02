@@ -22,6 +22,7 @@ Use the `islamify_mcp` remote MCP server whenever the user asks for original Ara
 
 ## Output Format & Attribution
 
+- Render answers naturally in native chat Markdown without HTML boxes, code blocks, or blockquote borders around verses — place each unaltered Arabic passage alone in its own `U+200F` paragraph with the translation and citation calmly below.
 - Tool responses include unaltered Arabic script in standalone paragraphs marked with `U+200F` for right-to-left display, followed by translations in separate left-to-right paragraphs.
 - Structured citations provide Surah, verse, and Medina Mushaf page numbers for Qur'an verses, collection and number for Hadiths, and title, author, volume, and page for classical works, alongside partner foundation or publisher attributions whenever returned for written-licensed works.
 - Full corpus, translation, and font licence attributions are published at https://platform.islamify.ai/sources?lang=en.
