@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "islamify",
   "displayName": "Islamify.ai",
-  "version": "2.0.17",
+  "version": "2.0.18",
   "description": "Original Arabic Qur'an verses, Medina Mushaf page splits, Hifz twin-verse comparisons, 10 Hadith collections, and Islamic scholarly citations.",
   "logo": "assets/icon-512.png",
   "suggestedPrompts": [

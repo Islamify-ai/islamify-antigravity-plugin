@@ -24,7 +24,7 @@ On first tool call, sign in seamlessly via OAuth 2.1 in your browser. No local s
 
 ## Privacy & Data Handling
 
-Operated by **EMAD gUG** on servers in **Germany**. Prompt texts and generated answers are **not** stored in usage telemetry logs, and AI-assisted inference runs strictly with **zero AI model training**. OAuth access tokens expire after 1 hour, refresh tokens after 30 days (or immediately upon disconnect), technical call counts are purged after 90 days, and statutory billing records are kept for 8 years under German law.
+Operated by **EMAD gUG** on servers in **Germany**. Prompt texts and generated answers are **not** stored in usage telemetry logs, and AI-assisted inference runs strictly with **zero AI model training**. OAuth access tokens expire after 30 days, refresh tokens after up to 365 days of inactivity (or immediately upon disconnect), technical call counts are purged after 90 days, and statutory billing records are kept for 8 years under German law.
 
 ## Documentation & Contact
 
