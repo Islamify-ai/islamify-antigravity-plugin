@@ -2,7 +2,7 @@
 
 The official **Islamify.ai** plugin for **Google Antigravity**, maintained by non-profit **EMAD gUG (haftungsbeschränkt)** in Munich, Germany.
 
-Connect Antigravity directly to our remote MCP server (`https://mcp.islamify.ai/mcp`) via OAuth 2.1 + PKCE to access unaltered Arabic Qur'an verses in 10 languages, exact 604-page Medina Mushaf splits, deterministic Hifz (Mutashabihat) twin-verse comparisons, 10 classical Hadith collections, quote verification, and over 4,700 classical and written-licensed Islamic scholarly works.
+Connect Antigravity directly to our remote MCP server (`https://mcp.islamify.ai/mcp`) via OAuth 2.1 + PKCE to access unaltered Arabic Qur'an verses in 10 languages, exact 604-page Medina Mushaf splits, deterministic Hifz (Mutashabihat) twin-verse comparisons, 10 classical Hadith collections, quote verification, and over 5,100 classical and written-licensed Islamic scholarly works. With the optional `keys:manage` scope, it can also manage and permanently revoke your Islamify.ai REST API keys (with two-step confirmation) and set spending caps.
 
 ## Installation
 
